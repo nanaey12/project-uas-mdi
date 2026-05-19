@@ -42,6 +42,8 @@ Fitur utama pada aplikasi:
 - Profile & Settings
 
 ## Developer:
-Nayla Ramadhani Rusli 
+Nayla Ramadhani Rusli
+
 Program Studi Teknologi Rekayasa Multimedia
+
 Politeknik Negeri Media Kreatif
