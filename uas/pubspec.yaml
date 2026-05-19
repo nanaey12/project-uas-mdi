@@ -1,0 +1,49 @@
+name: uas
+description: Aplikasi pengenalan kuliner khas Cianjur
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  
+  # Google Fonts (Plus Jakarta Sans + Be Vietnam Pro)
+  google_fonts: ^6.2.1
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # State management (optional - bisa diganti)
+  flutter_riverpod: ^2.4.10
+  
+  # Utilities
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Custom fonts - Adelia dari letternissa.com
+  # Taruh file .ttf di folder assets/fonts/
+  fonts:
+    - family: Adelia
+      fonts:
+        - asset: assets/fonts/Adelia.otf
+  
+  # Assets
+  assets:
+    - assets/images/
+    - assets/fonts/
